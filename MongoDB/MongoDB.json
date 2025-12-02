@@ -1,0 +1,44 @@
+{
+    "Numero_serie": "IHGCM82633A004352",
+    "placa": "ABC123",
+    "Modelo": "2022",
+    "Marca": "Toyota",
+    "Kilometraje": 15000,
+    "Tipo": "Sedan"
+}
+
+{
+    "Numero_serie": "SN45G792LK8ZQ1",
+    "placa": "UBC234",
+    "Modelo": "2025",
+    "Marca": "Mazda",
+    "Kilometraje": 13000,
+    "Tipo": "Sedan"
+}
+
+{
+    "Numero_serie": "TK78RT54JP2MX9",
+    "placa": "ZKC301",
+    "Modelo": "2023",
+    "Marca": "Toyota",
+    "Kilometraje": 25000,
+    "Tipo": "Camioneta"
+}
+
+{
+    "Numero_serie": "IN13FD87QA6WZ4",
+    "placa": "UBS205",
+    "Modelo": "2024",
+    "Marca": "Chevrolet",
+    "Kilometraje": 20000,
+    "Tipo": "Sedan"
+}
+
+{
+    "Numero_serie": "ZN90TL23VK1RY7",
+    "placa": "IYO453",
+    "Modelo": "2021",
+    "Marca": "Renault",
+    "Kilometraje": 25000,
+    "Tipo": "Sedan"
+}

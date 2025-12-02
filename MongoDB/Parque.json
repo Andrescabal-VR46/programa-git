@@ -1,0 +1,39 @@
+{
+     "nombre": " simon bolivar",
+     "ciudad": "Bogota",
+    "Area_m2": "40000",
+    "Tipos": "Recreativo",
+    "Visitantes_anuales": 1200000
+}
+
+{
+     "nombre": " Parque las Olas",
+     "ciudad": "Bogota",
+    "Area_m2": "40000",
+    "Tipos": "Acuatico",
+    "Visitantes_anuales": 1000000
+}
+
+{
+     "nombre": " Parque de los Novios",
+     "ciudad": "Medellin",
+    "Area_m2": "25000",
+    "Tipos": "Romantico",
+    "Visitantes_anuales": 3000000
+}
+
+{
+     "nombre": " Parque del cafe",
+     "ciudad": "Montenegro",
+    "Area_m2": "52000",
+    "Tipos": "Tematico",
+    "Visitantes_anuales": 8000000
+}
+
+{
+     "nombre": "Parque Arvi",
+     "ciudad": "Medellin",
+    "Area_m2": "176000",
+    "Tipos": "Ecologico",
+    "Visitantes_anuales": 600000
+}
